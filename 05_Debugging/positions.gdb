@@ -1,12 +1,12 @@
 set pagination off
 file ./range
 set $n = 0
-break range_get
+break range.c:26
 commands
     silent
     set $n = $n + 1
     if $n >= 28 && $n <= 35
-        printf "@@@ n=%d start=%d stop=%d step=%d current=%lld\n", $n, r->start, r->stop, r->step, r->current
+        printf "@@@ n=%d start=%d stop=%d step=%d current=%lld\n", $n, start, stop, step, i
     end
     continue
 end
