@@ -1,4 +1,4 @@
-.PHONY: all test clean install dist rpm
+.PHONY: all test clean
 
 all: range
 
@@ -18,19 +18,5 @@ test: range
 
 clean:
 	rm -f range gdb_1_output.txt gdb_2_output.txt gdb_1_out.txt gdb_2_out.txt
-	rm -f standard_1.txt standard_2.txt range-1.0.tar.gz
-	rm -rf range.dSYM .rpmbuild
-
-PREFIX ?= /usr/local
-BINDIR ?= $(PREFIX)/bin
-RPMBUILD ?= rpmbuild
-
-install: range
-	install -d "$(DESTDIR)$(BINDIR)"
-	install -m 755 range "$(DESTDIR)$(BINDIR)/range"
-
-dist:
-	tar -czf range-1.0.tar.gz range.c Makefile gdb_1.txt gdb_2.txt
-
-rpm: dist
-	$(RPMBUILD) -ba --define "_topdir $(CURDIR)/.rpmbuild" --define "_sourcedir $(CURDIR)" range.spec
+	rm -f standard_1.txt standard_2.txt
+	rm -rf range.dSYM
