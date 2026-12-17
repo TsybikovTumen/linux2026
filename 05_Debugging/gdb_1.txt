@@ -1,0 +1,7 @@
+break range.c:26 if i % 5 == 0
+commands
+    silent
+    printf "@@@M = %d N = %d S = %d i = %lld\n", start, stop, step, i
+    continue
+end
+run 1 12 > /dev/null
