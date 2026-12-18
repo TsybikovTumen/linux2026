@@ -1,0 +1,7 @@
+move infile outfile
+Копирует содержимое infile в outfile, заменяя прежнее содержимое.
+После успешного копирования и закрытия файлов удаляет infile.
+
+safemove infile outfile
+Запускает move с библиотекой libmove.so через LD_PRELOAD.
+Если имя исходного файла содержит PROTECT, исходный файл остаётся на месте.
