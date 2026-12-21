@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: guess 1.0\n"
+"PO-Revision-Date: 2026-12-21 14:54+0300\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/guess.c:19
+msgid "Yes"
+msgstr "Да"
+
+#: src/guess.c:20
+msgid "No"
+msgstr "Нет"
+
+#: src/guess.c:21
+msgid "Think of a number from 1 to 100."
+msgstr "Загадайте число от 1 до 100."
+
+#: src/guess.c:24
+#, c-format
+msgid "Is your number greater than %d? (%s/%s) "
+msgstr "Ваше число больше %d? (%s/%s) "
+
+#: src/guess.c:27
+#, c-format
+msgid "Input ended unexpectedly.\n"
+msgstr "Ввод неожиданно завершён.\n"
+
+#: src/guess.c:37
+#, c-format
+msgid "Please answer %s or %s.\n"
+msgstr "Ответьте «%s» или «%s».\n"
+
+#: src/guess.c:39
+#, c-format
+msgid "Your number is %d.\n"
+msgstr "Вы загадали число %d.\n"
